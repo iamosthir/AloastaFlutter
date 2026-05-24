@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145323180910",
+    "project_id": "aloasta-bed6e",
+    "storage_bucket": "aloasta-bed6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145323180910:android:aa67e73f2657b3d371b77f",
+        "android_client_info": {
+          "package_name": "com.aloasta.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPqKPpFDG-Qi2E0vspa_7oJLm18ywZ2kE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
